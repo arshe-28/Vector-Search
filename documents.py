@@ -1,0 +1,30 @@
+DOCUMENTS = [
+    "A familiar song can bring back memories of childhood because music becomes connected to people, places, and experiences.",
+    "Social media often shows carefully selected moments, which can make ordinary lives seem less exciting by comparison.",
+    "People sometimes keep objects with no practical use because those objects remind them of someone or an important moment.",
+    "Online dating platforms make it easier to meet people, but choosing from many profiles can also make relationships feel disposable.",
+    "Exploring an unfamiliar place encourages people to notice details and question routines they usually take for granted.",
+    "Music can influence emotions because rhythm, melody, and personal memories are connected to how people feel.",
+    "Frequent phone notifications interrupt attention and make it difficult to stay focused on one activity.",
+    "As people grow older, their interests can change, but childhood memories often remain emotionally meaningful.",
+    "Familiar routines can provide comfort because knowing what to expect reduces uncertainty in everyday life.",
+    "Artificial intelligence can support workplace tasks by helping people organize information, draft content, and analyze data.",
+    "Collecting objects can give people a sense of identity, belonging, or connection to a hobby and its community.",
+    "Advertising influences buying decisions by connecting products with emotions, lifestyles, and the needs people recognize in themselves.",
+    "A person can feel lonely even in a crowded room when they do not experience meaningful connection with others.",
+    "Hospitality practices differ across cultures, but welcoming guests often communicates respect, generosity, and care.",
+    "Travelling alone can help people become more independent because they make decisions and solve unfamiliar problems themselves.",
+    "Food delivery apps make meals convenient, but easy access can also influence how often people order instead of cooking.",
+    "People procrastinate for different reasons, including fear of failure, unclear goals, or feeling overwhelmed by a task.",
+    "Public parks and shared spaces give strangers opportunities to interact and help communities feel more connected.",
+    "Minimalism encourages people to keep fewer possessions and focus on the things that add value to their lives.",
+    "Digital photographs and messages preserve memories, but people may worry about losing access to them when devices or accounts change.",
+]
+
+QUERIES = [
+    "Why can a familiar melody make someone remember their childhood?",
+    "How do online platforms make people feel that everyone else has a better life?",
+    "What makes someone keep an item that has no practical use?",
+    "Why is it hard to focus when a phone keeps showing alerts?",
+    "How can visiting another country change the way a person thinks?",
+]
